@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact | Amara Gbondo</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+Amara <span>Gbondo</span>
+</div>
+
+<ul class="nav-links">
+<li><a href="index.html"><b>Home</b></a></li>
+<li><a href="about.html"><b>About</b></a></li>
+<li><a href="services.html"><b>Services</b></a></li>
+<li><a href="contact.html"><b>Contact</b></a></li>
+</ul>
+
+<div class="menu-btn">
+<i class="fa-solid fa-bars"></i>
+</div>
+
+</nav>
+
+<!-- CONTACT HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+Contact <span>Amara Gbondo</span>
+</h1>
+
+<p>
+Thank you for visiting. For professional inquiries,
+communication, collaboration, or healthcare administrative discussions,
+please reach out using the contact details below.
+</p>
+
+</div>
+
+<div class="hero-image">
+
+<img src="images/third.jpg"
+alt="Professional Contact">
+
+</div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="profile">
+
+<h2>Get In Touch</h2>
+
+<div class="profile-container">
+
+<div class="card">
+
+<i class="fa-solid fa-envelope"></i>
+
+<h3>Email</h3>
+
+<p>
+sadiqdad1980@gmail.com.com
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-phone"></i>
+
+<h3>Phone</h3>
+
+<p>
++23276-546-754
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-location-dot"></i>
+
+<h3>Location</h3>
+
+<p>
+Freetown, Sierra Leone
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT FORM -->
+
+<section class="about-preview">
+
+<h2>Send A Message</h2>
+<p> Please Enter Existing EMAIL ACCOUNT </p>
+
+<form id="contact-form" class="contact-form">
+
+<input
+type="text"
+name="from_name"
+placeholder="Your Name"
+required>
+
+<input
+type="email"
+name="from_email"
+placeholder="Your Email"
+required>
+
+<textarea
+name="message"
+rows="7"
+placeholder="Your Message"
+required></textarea>
+
+<button
+type="submit"
+class="btn gold-btn">
+
+Send Message
+
+</button>
+
+</form>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>Amara Gbondo</h3>
+
+<p>Professional Hospital Secretary</p>
+
+<div class="socials">
+
+
+<a href="https://wa.me/23276546754"><i class="fab fa-whatsapp"></i></a>
+
+<a href="mailto:sadiqdad1980.com"><i class="fas fa-envelope"></i></a>
+</div>
+
+<p class="copyright">
+<b>© 2026 Amara Gbondo | All Rights Reserved</b>
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+
+emailjs.init("h9-DfHFgkG4be_drK");
+
+document
+.getElementById("contact-form")
+
+.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+emailjs.sendForm(
+
+"service_mmmlwtt",
+"template_sp1pfvo",
+this
+
+)
+
+.then(function(){
+
+alert("Message Sent Successfully!");
+
+document
+.getElementById("contact-form")
+.reset();
+
+})
+
+.catch(function(error){
+
+alert("Failed To Send Message.");
+
+console.log(error);
+
+});
+
+});
+
+</script>
+
+</html>
